@@ -1,6 +1,7 @@
 
 sqlite operations
- @Override
+
+<code>
 public class DataBaseHelper extends SQLiteOpenHelper {
     Context context;
     public DataBaseHelper(Context context) {
@@ -67,9 +68,8 @@ public class DataBaseHelper extends SQLiteOpenHelper {
         int count = db.update(DBvalue.TABLE_NAME, cv, selection, selectionarg);
         Toast.makeText(context, count + " Recod updated", Toast.LENGTH_SHORT).show();
     }
-
 }
-`
+`<\code>
 
 
 
