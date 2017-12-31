@@ -1,6 +1,6 @@
 
 sqlite operations
-
+`
 public class DataBaseHelper extends SQLiteOpenHelper {
     Context context;
     public DataBaseHelper(Context context) {
@@ -69,7 +69,7 @@ public class DataBaseHelper extends SQLiteOpenHelper {
     }
 
 }
-
+`
 
 
 
