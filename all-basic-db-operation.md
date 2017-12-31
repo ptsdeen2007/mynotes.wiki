@@ -69,7 +69,7 @@ public class DataBaseHelper extends SQLiteOpenHelper {
         Toast.makeText(context, count + " Recod updated", Toast.LENGTH_SHORT).show();
     }
 }
-`<\code>
+<\code>
 
 
 
