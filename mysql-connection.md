@@ -32,7 +32,8 @@ else
 }
 ?>
 On main activity
-public void call(View v) {
+
+   public void call(View v) {
 
 name=etname.getText().toString();
 place=etplace.getText().toString();
