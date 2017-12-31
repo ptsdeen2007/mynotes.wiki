@@ -1,4 +1,5 @@
 
+sqlite operations
 
 public class DataBaseHelper extends SQLiteOpenHelper {
     Context context;
