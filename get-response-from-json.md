@@ -1,6 +1,6 @@
 @Override
 protected String doInBackground(String[] params) {
-    String srtUrl = "http://139.59.21.121/data?action=industry";
+    String srtUrl = "http://yourUrl";
     String response="";
     try {
         URL url = new URL(srtUrl);
